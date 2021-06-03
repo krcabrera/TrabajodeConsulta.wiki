@@ -1,3 +1,25 @@
+## **UNIVERSIDAD TÉCNICA PARTICULAR DE LOJA**
+La Universidad Católica de Loja
+
+
+ÁREA TÉNICA
+
+INGENIERÍA EN CIENCIAS DE LA COMPUTACIÓN
+
+**TRABAJO DE INVESTIGACIÓN**
+
+Asignaturas: 	**PROG ORIENTADA A OBJETOS**
+
+Estudiantes:  	Kevin Ramiro Cabrera Cabrera
+
+Docente:        JORGE LOPEZ
+
+***Abril – agosto 2021***
+
+
+
+
+
 ## **COMENTARIOS DE DOCUMENTACION "JavaDoc"**
 ****
 Documentar un proyecto es algo fundamental de cara a su futuro mantenimiento. Cuando programamos una clase, debemos generar documentación lo suficientemente detallada sobre ella como para que otros programadores sean capaces de usarla sólo con su interfaz. No debe existir necesidad de leer o estudiar su implementación, lo mismo que nosotros para usar una clase del API Java no leemos ni estudiamos su código fuente.
